@@ -3020,7 +3020,7 @@
           "text": "High-flow O2: 100% FiO2 via non-rebreathe mask reduces COHb half-life from ~5h (on air) to 60–90 min — start immediately; continue until COHb <5% and asymptomatic"
         },
         {
-          "text": "HBO UK indications: COHb >25%, any loss of consciousness, neurological deficit, cardiac involvement (ECG changes, arrhythmia), pregnancy (any COHb level) — contact national HBO centre"
+          "text": "Hyperbaric oxygen: NHS England does not routinely commission it for CO poisoning (2018 policy) because the evidence of benefit is uncertain. Give 100% oxygen. Discuss severe poisoning and every pregnant patient with NPIS/TOXBASE"
         },
         {
           "text": "Delayed neurological sequelae (DNS): cognitive and personality changes 2–6 weeks post-exposure; COHb at time of treatment does not predict risk; refer to neurology"
@@ -3042,17 +3042,17 @@
         "question": "A 28-year-old pregnant woman (12 weeks) is brought in from a house with a faulty boiler. She is alert, COHb 18% on co-oximetry ABG. SpO2 is 99% on air. What is the correct management?",
         "options": [
           "SpO2 is normal — discharge with CO alarm advice",
-          "High-flow O2 and arrange HBO regardless of COHb level in pregnancy",
-          "Standard O2 therapy only — HBO is contraindicated in pregnancy",
-          "COHb 18% is below HBO threshold — observe and discharge"
+          "High-flow 100% O2, obstetric review and advice from NPIS/TOXBASE",
+          "Low-flow O2 by nasal cannulae and observe for one hour",
+          "COHb 18% is only moderate — observe on air and discharge"
         ],
         "answer_index": 1,
-        "explanation": "In pregnancy, ANY detectable COHb level is an indication for HBO — fetal haemoglobin has even higher CO affinity and fetal CO elimination is slower. HBO is NOT contraindicated in pregnancy. The apparently normal SpO2 demonstrates the oximetry trap — always use co-oximetry ABG in suspected CO poisoning."
+        "explanation": "Fetal haemoglobin binds CO more tightly and the fetus clears CO up to 4 to 5 times more slowly than the mother, so her COHb may not reflect the fetal level (UKHSA). Start 100% oxygen at once and get specialist advice. NHS England does not routinely commission hyperbaric oxygen for CO poisoning. The apparently normal SpO2 demonstrates the oximetry trap — always use co-oximetry ABG in suspected CO poisoning."
       },
       "source": {
-        "title": "Carbon Monoxide Poisoning",
-        "publisher": "Life in the Fast Lane",
-        "url": "https://litfl.com/carbon-monoxide-poisoning/"
+        "title": "Clinical Commissioning Policy: Hyperbaric oxygen therapy for carbon monoxide poisoning",
+        "publisher": "NHS England",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2018/07/hbot-for-carbon-monoxide-poisoning-v2.pdf"
       },
       "deep_dive_url": "https://emcrit.org/ibcc/co/"
     },
