@@ -1432,10 +1432,10 @@
           "text": "hs-cTnI and hs-cTnT are different assays with different reference limits — always check your local lab's 99th-percentile upper reference limit (URL)"
         },
         {
-          "text": "ESC 0h/1h algorithm: if 0h value <5 ng/L AND absolute rise <3 ng/L at 1h, rule-out sensitivity exceeds 99%"
+          "text": "ESC 0h/1h algorithm: the cut-offs are assay-specific. hs-cTnT (Elecsys): rule out if 0h is <5 ng/L (pain onset >3 h ago), or 0h is <12 and the 1h change is <3. hs-cTnI (Architect): <4, or <5 with a 1h change <2. Use the values for your own lab"
         },
         {
-          "text": "Significant delta: a rise ≥3–5 ng/L (absolute) between 0h and 1h samples is considered significant — relative percentage rise alone is unreliable"
+          "text": "Significant delta: the rule-in 1h change is also assay-specific (≥5 ng/L for hs-cTnT Elecsys, ≥6 ng/L for hs-cTnI Architect) — relative percentage rise alone is unreliable"
         },
         {
           "text": "Non-ACS causes of troponin elevation: PE, myocarditis, demand ischaemia, renal failure, sepsis, stroke, tachyarrhythmia — do not equate elevation with ACS"
@@ -1462,15 +1462,15 @@
         ]
       },
       "quiz": {
-        "question": "A 55-year-old with atypical chest pain has hs-cTnI 6 ng/L at 0h and 7 ng/L at 1h (local URL 52 ng/L). Which statement is correct?",
+        "question": "A 55-year-old with atypical chest pain has hs-cTnT (Elecsys) 6 ng/L at 0h and 7 ng/L at 1h (local URL 14 ng/L). Which statement is correct?",
         "options": [
           "ACS is confirmed — activate the cath lab",
-          "Both values are below the URL and the delta is <3 ng/L — this meets low-risk ESC 0h/1h rule-out criteria",
+          "The 0h value is <12 ng/L and the 1h change is <3 ng/L — this meets the ESC 0h/1h rule-out criteria for this assay",
           "A third troponin at 3h is mandatory before any decision",
           "The patient must be admitted to the coronary care unit"
         ],
         "answer_index": 1,
-        "explanation": "Both values are well below the 99th-percentile URL and the absolute delta of 1 ng/L is below the 3 ng/L threshold. This meets ESC 0h/1h rule-out criteria if clinical assessment is concordant — early discharge with HEART score stratification is appropriate."
+        "explanation": "For hs-cTnT (Elecsys), a 0h value below 12 ng/L with a 1h change below 3 ng/L meets the ESC 0h/1h rule-out criteria. The cut-offs differ for each assay, so the same numbers on a troponin I assay may not rule out. Early discharge is appropriate only if the clinical assessment and ECG agree."
       },
       "source": {
         "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
@@ -1509,7 +1509,7 @@
           "text": "Add glucose 10% alongside insulin when blood glucose <14 mmol/L to prevent hypoglycaemia while continuing ketone clearance"
         },
         {
-          "text": "Resolution criteria (JBDS): ketones <0.3 mmol/L, venous pH >7.3, bicarbonate >18 mmol/L — NOT simply when glucose normalises"
+          "text": "Resolution criteria (JBDS): ketones <0.6 mmol/L and venous pH >7.3 — NOT simply when glucose normalises. Do not rely on bicarbonate after the first 6 hours, because the chloride in saline keeps it low"
         },
         {
           "text": "Euglycaemic DKA on SGLT2 inhibitors: glucose may be near-normal — check ketones in all sick diabetics regardless of glucose level"
@@ -1523,7 +1523,7 @@
           "1h: if K+ ≥3.5 mmol/L, start FRII 0.1 units/kg/h",
           "Target: ketones falling ≥0.5 mmol/L/h OR bicarbonate rising ≥3 mmol/L/h OR glucose falling ≥3 mmol/L/h",
           "If targets not met at 1h: increase FRII by 1 unit/h (not by increasing fluid rate arbitrarily)",
-          "Add 10% glucose once BG <14 mmol/L — do NOT reduce insulin at this point",
+          "Add 10% glucose once BG <14 mmol/L — do not stop insulin; JBDS says consider reducing it to 0.05 units/kg/h to lower the risk of hypoglycaemia and hypokalaemia",
           "Cerebral oedema risk: headache or altered GCS during treatment → immediate critical care involvement"
         ]
       },
@@ -1651,7 +1651,7 @@
           "text": "Topical TXA for epistaxis: 500 mg in 5 mL soaked gauze — reduces rebleeding and procedure time in RCTs"
         },
         {
-          "text": "CRASH-3 (SAH): TXA did not reduce disability or death overall; possible benefit within 3h but increased cerebral ischaemic events — not standard UK practice"
+          "text": "CRASH-3 (traumatic brain injury, Lancet 2019): head injury death within 3 h of injury 18.5% with TXA vs 19.8% with placebo (RR 0.94, 95% CI 0.86–1.02); fewer deaths in mild-to-moderate injury (RR 0.78, 0.64–0.95), no clear effect in severe injury; no rise in vascular occlusive events"
         }
       ],
       "deep_dive": {
@@ -1969,7 +1969,7 @@
           "text": "Wellens syndrome Type A: biphasic T-waves V2–V3; Type B: deeply inverted symmetric T-waves V2–V3 — both indicate critical LAD proximal stenosis; do NOT exercise test"
         },
         {
-          "text": "Modified Sgarbossa criteria for LBBB: concordant ST elevation ≥1 mm (score 5), concordant ST depression ≥1 mm in V1–V3 (score 3), excessive discordant elevation >25% of S-wave (score 2); score ≥3 = STEMI equivalent"
+          "text": "Modified Sgarbossa criteria for LBBB (any ONE is positive, no points score): concordant ST elevation ≥1 mm; concordant ST depression ≥1 mm in V1–V3; ST elevation ≥1 mm that is discordant and ≥25% of the preceding S-wave. The points score (≥3) belongs to the original criteria"
         },
         {
           "text": "aVR ST elevation ≥1 mm with diffuse ST depression: suggests left main or proximal LAD occlusion — high mortality, needs emergent cath lab activation"
@@ -1987,7 +1987,7 @@
         "points": [
           "De Winter, posterior STEMI, aVR elevation: activate cath lab pathway as for STEMI — do not wait for troponin result",
           "Wellens: patient is pain-free, ECG shows reperfusion injury — high re-occlusion risk; admit, avoid exercise testing, urgent cardiology review",
-          "Sgarbossa in LBBB: score ≥3 with ongoing chest pain warrants cath lab activation regardless of LBBB age",
+          "Sgarbossa in LBBB: any one modified criterion with ongoing chest pain warrants cath lab activation regardless of LBBB age",
           "Right ventricular MI: right-sided leads V3R–V5R routine in all inferior STEMIs; treat shock with fluids and dobutamine, not vasodilators",
           "Retrospective: if pain resolved and ECG normalised, serial ECGs and urgent cardiology outpatient review may be appropriate"
         ]
@@ -2100,7 +2100,7 @@
           "text": "Levels before 4h post-ingestion cannot be interpreted on the nomogram — wait or treat empirically if >150 mg/kg or >12 g ingested"
         },
         {
-          "text": "Two-bag NAC regimen (2019 MHRA update): 100 mg/kg in 200 mL 5% glucose over 2h, then 200 mg/kg in 500 mL 5% glucose over 10h — reduces adverse reactions vs old three-bag"
+          "text": "Two-bag 12-hour NAC regimen (check TOXBASE for the current regimen): 100 mg/kg in 200 mL 5% glucose over 2h, then 200 mg/kg in 500 mL 5% glucose over 10h — reduces adverse reactions vs old three-bag"
         },
         {
           "text": "NAC anaphylactoid reaction: occurs in ~15%; slow infusion, give chlorphenamine 10 mg IV and hydrocortisone — do NOT stop NAC"
@@ -2613,13 +2613,13 @@
       "frcem_relevant": true,
       "bullets": [
         {
-          "text": "Stanford Type A (ascending aorta involved): surgical emergency; mortality 1–2% per hour without intervention"
+          "text": "Stanford Type A (ascending aorta involved): surgical emergency. The often-quoted 1–2% mortality per hour is from early data; in IRAD 1996–2018 it was about 0.5% per hour over the first 48 h if managed medically (JAMA Cardiol 2022)"
         },
         {
           "text": "Stanford Type B (descending only): medical management with beta-blocker + analgesia; surgery/TEVAR if complicated by malperfusion or rupture"
         },
         {
-          "text": "ADD-RS (Aortic Dissection Detection Risk Score): one point each for high-risk history (abrupt tearing/ripping pain), exam (pulse deficit, BP differential ≥20 mmHg, aortic regurgitation), imaging (mediastinal widening) — score ≥1: CT aortogram"
+          "text": "ADD-RS (Aortic Dissection Detection Risk Score, 0–3): one point for each category present — high-risk conditions (e.g. Marfan, family history, known aneurysm), high-risk pain (abrupt, severe, ripping or tearing), high-risk examination (pulse deficit or BP differential, focal neurology with pain, new aortic regurgitation, shock). Chest X-ray is not part of the score. In IRAD 4.3% of confirmed dissections scored 0"
         },
         {
           "text": "The STEMI trap: inferior STEMI can be caused by Type A dissection occluding the right coronary ostium — thrombolysis is catastrophic; CT aortogram BEFORE any reperfusion therapy if dissection is in the differential"
@@ -2731,7 +2731,7 @@
     {
       "id": "anaphylaxis-ng258",
       "date": "",
-      "title": "Anaphylaxis — NICE NG258, Three Tryptase Samples, and Biphasic Reactions",
+      "title": "Anaphylaxis — NICE NG258, Tryptase Timing, and Biphasic Reactions",
       "category": "resus",
       "tags": [
         "anaphylaxis",
@@ -2752,16 +2752,16 @@
           "text": "Paediatric adrenaline doses: >12 years 0.5 mg; 6–12 years 0.3 mg; <6 years 0.15 mg IM — all using 1:1000 preparation"
         },
         {
-          "text": "Three mast cell tryptase samples (NG258): 1st at 30–120 min post-onset, 2nd at 3–4h, 3rd baseline >24h or at follow-up — all three are required to confirm diagnosis"
+          "text": "Mast cell tryptase (NG258), age 16 or over: 1st as soon as possible after emergency treatment has started, 2nd ideally within 1–2 h and no later than 4 h from onset. The allergy service may take a baseline sample at follow-up. Under 16: consider the same samples if venom, drug or idiopathic cause is suspected"
         },
         {
-          "text": "Observation period: minimum 6–12h for moderate reactions; 24h if severe, previous biphasic reaction, or laryngeal oedema — biphasic reactions occur in 3–20%, up to 72h later"
+          "text": "Observation (NG258): consider discharge after 2 h if there was a good response to a single IM dose and the other NICE conditions are met; at least 6 h after symptoms resolve if 2 IM doses were needed or there is a previous biphasic reaction; at least 12 h if more than 2 doses, severe asthma or severe respiratory compromise (see NG258 for the full list)"
         },
         {
-          "text": "Steroids NOT recommended routinely in initial management (NICE NG258 2024 update) — no evidence they prevent biphasic reactions; antihistamines also not first-line"
+          "text": "Steroids are NOT recommended routinely in the initial management of anaphylaxis (Resuscitation Council UK 2021); antihistamines are not first-line treatment either"
         },
         {
-          "text": "Discharge: 2 adrenaline auto-injectors + written action plan + antihistamine/prednisolone course + mandatory allergy referral (NG258 requirement, not optional)"
+          "text": "Discharge (NG258): 2 in-date adrenaline auto-injectors with training (unless due to a drug that can easily be avoided), written information including biphasic reactions, and referral to a specialist allergy service"
         }
       ],
       "deep_dive": {
@@ -2875,7 +2875,7 @@
       "frcem_relevant": true,
       "bullets": [
         {
-          "text": "Meningococcal septicaemia: non-blanching petechiae/purpura — glass test; benzylpenicillin 1.2 g IV immediately; do not wait for bloods; call critical care now"
+          "text": "Meningococcal septicaemia: non-blanching petechiae/purpura — glass test; ceftriaxone IV immediately in hospital (adult 2 g); IM/IV benzylpenicillin or ceftriaxone is for before hospital (NICE NG240); do not wait for bloods; call critical care now"
         },
         {
           "text": "SJS vs TEN: SJS <10% BSA skin detachment, TEN >30%, overlap 10–30%; positive Nikolsky sign (skin detaches with lateral pressure); mucous membrane involvement is key"
@@ -3020,7 +3020,7 @@
           "text": "High-flow O2: 100% FiO2 via non-rebreathe mask reduces COHb half-life from ~5h (on air) to 60–90 min — start immediately; continue until COHb <5% and asymptomatic"
         },
         {
-          "text": "HBO UK indications: COHb >25%, any loss of consciousness, neurological deficit, cardiac involvement (ECG changes, arrhythmia), pregnancy (any COHb level) — contact national HBO centre"
+          "text": "Hyperbaric oxygen: NHS England does not routinely commission it for CO poisoning (2018 policy) because the evidence of benefit is uncertain. Give 100% oxygen. Discuss severe poisoning and every pregnant patient with NPIS/TOXBASE"
         },
         {
           "text": "Delayed neurological sequelae (DNS): cognitive and personality changes 2–6 weeks post-exposure; COHb at time of treatment does not predict risk; refer to neurology"
@@ -3042,17 +3042,17 @@
         "question": "A 28-year-old pregnant woman (12 weeks) is brought in from a house with a faulty boiler. She is alert, COHb 18% on co-oximetry ABG. SpO2 is 99% on air. What is the correct management?",
         "options": [
           "SpO2 is normal — discharge with CO alarm advice",
-          "High-flow O2 and arrange HBO regardless of COHb level in pregnancy",
-          "Standard O2 therapy only — HBO is contraindicated in pregnancy",
-          "COHb 18% is below HBO threshold — observe and discharge"
+          "High-flow 100% O2, obstetric review and advice from NPIS/TOXBASE",
+          "Low-flow O2 by nasal cannulae and observe for one hour",
+          "COHb 18% is only moderate — observe on air and discharge"
         ],
         "answer_index": 1,
-        "explanation": "In pregnancy, ANY detectable COHb level is an indication for HBO — fetal haemoglobin has even higher CO affinity and fetal CO elimination is slower. HBO is NOT contraindicated in pregnancy. The apparently normal SpO2 demonstrates the oximetry trap — always use co-oximetry ABG in suspected CO poisoning."
+        "explanation": "Fetal haemoglobin binds CO more tightly and the fetus clears CO up to 4 to 5 times more slowly than the mother, so her COHb may not reflect the fetal level (UKHSA). Start 100% oxygen at once and get specialist advice. NHS England does not routinely commission hyperbaric oxygen for CO poisoning. The apparently normal SpO2 demonstrates the oximetry trap — always use co-oximetry ABG in suspected CO poisoning."
       },
       "source": {
-        "title": "Carbon Monoxide Poisoning",
-        "publisher": "Life in the Fast Lane",
-        "url": "https://litfl.com/carbon-monoxide-poisoning/"
+        "title": "Clinical Commissioning Policy: Hyperbaric oxygen therapy for carbon monoxide poisoning",
+        "publisher": "NHS England",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2018/07/hbot-for-carbon-monoxide-poisoning-v2.pdf"
       },
       "deep_dive_url": "https://emcrit.org/ibcc/co/"
     },
@@ -3137,10 +3137,10 @@
       "frcem_relevant": true,
       "bullets": [
         {
-          "text": "Rocuronium >1.2 mg/kg significantly improves first-attempt intubation success — a 2026 retrospective analysis in ED and ICU settings (Am J Emerg Med, PMID 42385663) confirms this dose-response relationship"
+          "text": "Rocuronium >1.2 mg/kg was associated with better first-attempt intubation success (100% vs 89.5%) — a 2026 single-centre retrospective review (Am J Emerg Med, PMID 42385663). No difference in other outcomes, so this is weak evidence"
         },
         {
-          "text": "Standard intubating dose 1.2 mg/kg (3× ED95): onset 60–90 seconds; the traditional 0.6 mg/kg (1× ED95) is inadequate for RSI — do not use doses <1.2 mg/kg"
+          "text": "Standard intubating dose 1.2 mg/kg: onset 60–90 seconds; the traditional 0.6 mg/kg is inadequate for RSI — do not use doses <1.2 mg/kg"
         },
         {
           "text": "For maximum onset speed: 1.6 mg/kg provides conditions comparable to suxamethonium 1.5 mg/kg at 90 seconds — use when aspiration risk is highest"
@@ -3166,7 +3166,7 @@
           "Choose suxamethonium: known/predicted difficult airway where wake-up is desirable, no hyperkalaemia risk, no MH history",
           "Absolute suxamethonium contraindications: hyperkalaemia, burns/crush >24h, denervation syndromes, myopathies, personal/FH malignant hyperthermia",
           "High-risk rocuronium: myasthenia gravis (unpredictable block), severe hepatic failure (prolonged duration)",
-          "KETAMINE-RSI trial (NEJM 2026, PMID 41369227): no mortality difference between ketamine and etomidate — induction drug choice should reflect individual haemodynamics"
+          "RSI trial (NEJM 2026, PMID 41369227): no mortality difference between ketamine and etomidate — induction drug choice should reflect individual haemodynamics"
         ]
       },
       "quiz": {
@@ -3395,7 +3395,7 @@
     {
       "id": "paediatric-septic-shock-fluids",
       "date": "",
-      "title": "Paediatric Septic Shock Fluids — SQUEAKY Trial: Balanced Crystalloid or Saline?",
+      "title": "Paediatric Septic Shock Fluids — PRoMPT BOLUS Trial: Balanced Crystalloid or Saline?",
       "category": "pem",
       "tags": [
         "paeds",
@@ -3407,7 +3407,7 @@
       "frcem_relevant": true,
       "bullets": [
         {
-          "text": "PALISI SQUEAKY trial (NEJM 2026, PMID 42028918): 47 EDs across 5 countries, children with septic shock — balanced crystalloid vs 0.9% saline — NO significant difference in death, new RRT, or persistent kidney dysfunction"
+          "text": "PRoMPT BOLUS trial (NEJM 2026, PMID 42028918): 47 EDs across 5 countries, children with septic shock — balanced crystalloid vs 0.9% saline — NO significant difference in death, new RRT, or persistent kidney dysfunction"
         },
         {
           "text": "The theoretical harm of normal saline (hyperchloraemic metabolic acidosis, renal vasoconstriction) did not translate to clinical outcome difference in this large paediatric study"
@@ -3416,16 +3416,16 @@
           "text": "Adult data (SMART, SALT-ED): balanced crystalloids showed modest AKI benefits in adults — still used preferentially in adults; paediatric evidence is now less clear-cut"
         },
         {
-          "text": "Current practice post-SQUEAKY: either fluid type is acceptable in paediatric septic shock; use what is available; never delay resuscitation to obtain balanced crystalloid"
+          "text": "Current practice after PRoMPT BOLUS: either fluid type is acceptable in paediatric septic shock; use what is available; never delay resuscitation to obtain balanced crystalloid"
         },
         {
-          "text": "Volume matters more than type: reassess after every 10 mL/kg bolus; total 40–60 mL/kg before vasopressor consideration; watch for fluid overload (hepatomegaly, crackles, gallop rhythm)"
+          "text": "Volume matters more than type: reassess after every 10 mL/kg bolus; if there is no improvement after a second bolus, alert a consultant to attend (NICE NG254) and start planning vasoactive support; watch for fluid overload (hepatomegaly, crackles, gallop rhythm)"
         },
         {
           "text": "Children with CHD, DKA, or severe malnutrition: follow disease-specific pathways — standard fluid bolus approach does NOT apply"
         },
         {
-          "text": "Vasopressors in paediatric septic shock: adrenaline first-line for warm distributive shock; noradrenaline reasonable; dopamine no longer recommended as first-line (NEJM)"
+          "text": "Vasoactive drugs in paediatric septic shock: start early with consultant and critical care advice (adrenaline or noradrenaline, by your regional retrieval service protocol)"
         }
       ],
       "deep_dive": {
@@ -3443,12 +3443,12 @@
         "question": "A 5-year-old with septic shock has received 20 mL/kg Plasmalyte. HR 155, CRT 4 seconds. Only 0.9% saline is available. What is the correct approach?",
         "options": [
           "Delay resuscitation until Plasmalyte is obtained — saline causes renal injury",
-          "Give next bolus of 10 mL/kg 0.9% saline — SQUEAKY trial shows no outcome difference",
+          "Give next bolus of 10 mL/kg 0.9% saline — PRoMPT BOLUS trial shows no outcome difference",
           "Switch to albumin — 0.9% saline is contraindicated in children",
           "Start vasopressors now — 20 mL/kg is the maximum safe bolus"
         ],
         "answer_index": 1,
-        "explanation": "The SQUEAKY trial (NEJM 2026) found no significant difference between balanced crystalloid and 0.9% saline in paediatric septic shock. Clinical resuscitation should never be delayed for fluid type. Continue with available fluid and reassess after each bolus."
+        "explanation": "The PRoMPT BOLUS trial (NEJM 2026) found no significant difference between balanced crystalloid and 0.9% saline in paediatric septic shock. Clinical resuscitation should never be delayed for fluid type. Continue with available fluid and reassess after each bolus."
       },
       "source": {
         "title": "Balanced Fluid or 0.9% Saline in Children Treated for Septic Shock",
@@ -3514,7 +3514,7 @@
           "Whole blood is proven superior and should be the first product"
         ],
         "answer_index": 2,
-        "explanation": "1:1:1 haemostatic resuscitation is the standard UK MHP practice. Large-volume crystalloid worsens dilutional coagulopathy. Prehospital whole blood showed non-inferiority but not superiority in the 2026 NHS NEJM trial. FFP-first has some supporting evidence but standard MHP packs deliver 1:1:1 simultaneously."
+        "explanation": "1:1:1 haemostatic resuscitation is the standard UK MHP practice. Large-volume crystalloid worsens dilutional coagulopathy. Prehospital whole blood was not superior to standard care in the 2026 NHS NEJM trial. FFP-first has some supporting evidence but standard MHP packs deliver 1:1:1 simultaneously."
       },
       "source": {
         "title": "Prehospital Whole Blood in Traumatic Hemorrhage — A Randomized Controlled Trial",
@@ -3612,10 +3612,10 @@
           "text": "Haemodynamic resuscitation: pRBC transfusion target Hb >70 g/L (>80 g/L if cardiovascular disease); restrictive transfusion strategy associated with better outcomes in UGIB"
         },
         {
-          "text": "IV PPI: pantoprazole or omeprazole 40 mg IV before endoscopy — reduces high-risk endoscopic stigmata; does NOT reduce mortality but reduces re-bleeding and surgery need"
+          "text": "PPI: NICE CG141 says do NOT offer a PPI or H2 blocker before endoscopy in suspected non-variceal bleeding. Offer a PPI after endoscopy if there are stigmata of recent haemorrhage"
         },
         {
-          "text": "Terlipressin 2 mg IV (variceal bleed): first-line vasoactive drug for suspected variceal haemorrhage; continue 1 mg QDS for up to 5 days; ceftriaxone 1 g IV OD mandatory for SBP prophylaxis"
+          "text": "Terlipressin 2 mg IV (variceal bleed): first-line vasoactive drug for suspected variceal haemorrhage; the UK licence is 2 mg every 4 h until bleeding is controlled for 24 h, max 48 h (1 mg every 4 h if under 50 kg or adverse effects). NICE CG141 allows up to 5 days, which is off-label; ceftriaxone 1 g IV OD mandatory for SBP prophylaxis"
         },
         {
           "text": "Sengstaken-Blakemore or Minnesota tube: balloon tamponade for uncontrolled variceal bleeding as a bridge to TIPSS — last resort, risk of oesophageal necrosis and aspiration"
@@ -3629,7 +3629,7 @@
         "heading": "UGIB Pathway — Variceal vs Non-Variceal",
         "steps": [
           "Stabilise: 2 large-bore IVs, group and screen, consider early intubation for GCS ≤8 or massive ongoing haemorrhage before endoscopy",
-          "Non-variceal: IV PPI, transfuse to Hb ≥70, GBS ≥12 or haemodynamic instability → urgent endoscopy within 12h",
+          "Non-variceal: no PPI before endoscopy (NICE CG141), transfuse to Hb ≥70, GBS ≥12 or haemodynamic instability → urgent endoscopy within 12h",
           "Variceal suspected (cirrhosis, portal hypertension signs): terlipressin + ceftriaxone immediately, GI/hepatology referral",
           "GBS 0–1: discharge with outpatient endoscopy in 24–72h — validated as safe and cost-effective",
           "Anticoagulated patients: do not routinely reverse unless life-threatening haemorrhage — discuss haematology",
@@ -3645,7 +3645,7 @@
           "FFP for coagulopathy correction"
         ],
         "answer_index": 1,
-        "explanation": "In a cirrhotic with haematemesis and shock, variceal haemorrhage must be assumed. Terlipressin reduces portal pressure and variceal bleeding. Ceftriaxone prophylaxis is mandatory — infection-related mortality is significant in variceal bleeding. IV PPI is not the priority here."
+        "explanation": "In a cirrhotic with haematemesis and shock, variceal haemorrhage must be assumed. Terlipressin reduces portal pressure and variceal bleeding. Ceftriaxone prophylaxis is mandatory — infection-related mortality is significant in variceal bleeding. NICE CG141 says not to give a PPI before endoscopy in suspected non-variceal bleeding, and it is not the priority here."
       },
       "source": {
         "title": "Emergency Department Predictors of Mortality in Upper GI Bleeding",
@@ -3871,7 +3871,7 @@
           "text": "ECD definition: unplanned escalation to ICU, cardiac arrest, or death within 24h of ED admission — risk increases with each additional hour of boarding"
         },
         {
-          "text": "BMJ 2026 (PMID 42521355): a patient died from sepsis after ED discharge due to overcrowding — NHS England serious incident; overcrowding directly causing missed deterioration is now a medico-legal standard"
+          "text": "BMJ news report, July 2026 (PMID 42521355): a man died from sepsis after an emergency department discharged him owing to overcrowding"
         },
         {
           "text": "Monitoring standards for boarded patients: NEWS2 documented at least every 2 hours; medical review with every 3-point NEWS2 change; document when suboptimal monitoring is capacity-imposed"
@@ -3936,7 +3936,7 @@
           "text": "Mechanism: drowning is an asphyxial arrest — primary hypoxia precedes circulatory collapse; oxygen delivery through rescue breathing is essential, unlike adult VF arrest where compressions alone are effective"
         },
         {
-          "text": "Paediatric CPR ratios: 2-rescuer 15:2 (compressions:breaths); 1-rescuer 30:2 — rescue breaths are integral, not optional adjuncts"
+          "text": "Paediatric CPR ratios: 2-rescuer 15:2 (compressions:breaths); 1-rescuer 30:2 — start with 5 rescue breaths (RCUK 2025); rescue breaths are integral, not optional"
         },
         {
           "text": "Bystander rescue breathing in drowning: RCUK strongly advocates CPR with rescue breaths for drowning; compression-only bystander CPR is an inadequate response in asphyxial arrest"
