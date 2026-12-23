@@ -27,7 +27,7 @@
   --border:     #d1d9e0;
   --text:       #111827;
   --text-soft:  #374151;
-  --text-faint: #6b7280;
+  --text-faint: #5b6472;
 
   /* Section accent colours */
   --s1:         #1d4ed8;   /* blue   — all staff */
@@ -267,7 +267,7 @@ main {
   font-size: 0.78rem; color: #065f46; line-height: 1.35; margin-bottom: 0.15rem;
 }
 .hv-trial-item__incl {
-  font-size: 0.72rem; color: #6b7280; font-style: italic; margin-bottom: 0.15rem;
+  font-size: 0.72rem; color: #5b6472; font-style: italic; margin-bottom: 0.15rem;
 }
 .hv-trial-item__action {
   font-size: 0.75rem; color: #064e3b;
@@ -505,7 +505,7 @@ body.handover .hv-paper__qr-col .hv-paper__no-qr { width: 90px; height: 90px; }
     <!-- S1 — All staff (blue) -->
     <div class="hv-col hv-col--s1">
       <div class="hv-col__hdr">Section 1 — All staff</div>
-      <div class="hv-card">
+      <div class="hv-card" tabindex="0" role="region" aria-label="Section 1 — All staff">
         <div class="pb">
           <div class="pb__hdr">Introductions</div>
           <ul class="pl">
@@ -547,7 +547,7 @@ body.handover .hv-paper__qr-col .hv-paper__no-qr { width: 90px; height: 90px; }
     <!-- S2 — Resus / Education / Paeds (teal) -->
     <div class="hv-col hv-col--s2">
       <div class="hv-col__hdr">Section 2 — Resus · Education · Paeds</div>
-      <div class="hv-card">
+      <div class="hv-card" tabindex="0" role="region" aria-label="Section 2 — Resus · Education · Paeds">
         <div class="pb">
           <div class="pb__hdr">Resus handover</div>
           <ul class="pl">
@@ -577,7 +577,7 @@ body.handover .hv-paper__qr-col .hv-paper__no-qr { width: 90px; height: 90px; }
     <!-- S3 — Split into teams (amber) -->
     <div class="hv-col hv-col--s3">
       <div class="hv-col__hdr">Section 3 — Split into teams</div>
-      <div class="hv-card">
+      <div class="hv-card" tabindex="0" role="region" aria-label="Section 3 — Split into teams">
         <div class="pb">
           <div class="pb__hdr">Majors</div>
           <ul class="pl">
@@ -612,7 +612,7 @@ body.handover .hv-paper__qr-col .hv-paper__no-qr { width: 90px; height: 90px; }
     <!-- Meetings sidebar (violet) -->
     <div class="hv-col hv-col--meet">
       <div class="hv-col__hdr">Upcoming</div>
-      <div class="hv-card">
+      <div class="hv-card" tabindex="0" role="region" aria-label="Upcoming">
         <div class="pb">
           <div class="pb__hdr">Educational events</div>
           <div id="hv-meetings"><div class="meet-empty">Loading…</div></div>
